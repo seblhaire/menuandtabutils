@@ -1,6 +1,8 @@
 <?php
 
-namespace Seblhaire\MenuAndTabUtils;
+namespace Seblhaire\MenuAndTabUtils\Services;
+
+use Seblhaire\MenuAndTabUtils\Classes\MenuBuilder;
 
 class MenuService implements MenuServiceContract {
 

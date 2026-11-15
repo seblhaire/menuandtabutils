@@ -1,8 +1,9 @@
 <?php
 
-namespace Seblhaire\MenuAndTabUtils;
+namespace Seblhaire\MenuAndTabUtils\Facades;
 
 use Illuminate\Support\Facades\Facade;
+use Sebllhaire\MenuAndTabUtils\Services\BreadcrumbService;
 
 class BreadcrumbUtils extends Facade {
 

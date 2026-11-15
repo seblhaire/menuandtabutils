@@ -1,6 +1,8 @@
 <?php
 
-namespace Seblhaire\MenuAndTabUtils;
+namespace Seblhaire\MenuAndTabUtils\Facades;
+
+use Seblhaire\MenuAndTabUtils\Services\TabService;
 
 use Illuminate\Support\Facades\Facade;
 

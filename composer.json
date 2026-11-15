@@ -16,17 +16,17 @@
     },
     "require": {
         "php": ">=8.4",
-        "illuminate/http": "^11.0|^12.0|^13.0"
+        "illuminate/http": "^13.0"
     },
     "extra": {
       "laravel": {
           "providers": [
-            "Seblhaire\\MenuAndTabUtils\\MenuServiceProvider"
+            "Seblhaire\\MenuAndTabUtils\\Providers\\MenuServiceProvider"
           ],
           "aliases": {
-              "MenuUtils": "Seblhaire\\MenuAndTabUtils\\MenuUtils",
-              "TabUtils": "Seblhaire\\MenuAndTabUtils\\TabUtils",
-              "BreadcrumbUtils": "Seblhaire\\MenuAndTabUtils\\BreadcrumbUtils"
+              "MenuUtils": "Seblhaire\\MenuAndTabUtils\\Facades\\MenuUtils",
+              "TabUtils": "Seblhaire\\MenuAndTabUtils\\Facades\\TabUtils",
+              "BreadcrumbUtils": "Seblhaire\\MenuAndTabUtils\\Facades\\BreadcrumbUtils"
           }
         }
     }

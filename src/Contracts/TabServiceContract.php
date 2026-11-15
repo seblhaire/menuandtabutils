@@ -1,6 +1,6 @@
 <?php
 
-namespace Seblhaire\MenuAndTabUtils;
+namespace Seblhaire\MenuAndTabUtils\Contracts;
 
 interface TabServiceContract {
 
