@@ -8,7 +8,7 @@ use Seblhaire\MenuAndTabUtils\Services\MenuService;
 use Seblhaire\MenuAndTabUtils\Services\BreadcrumbService;
 use Seblhaire\MenuAndTabUtils\Services\TabService;
 use Seblhaire\MenuAndTabUtils\Contracts\MenuServiceContract;
-use Seblhaire\MenuAndTabUtils\Contracts\TabServiceContract
+use Seblhaire\MenuAndTabUtils\Contracts\TabServiceContract;
 use Seblhaire\MenuAndTabUtils\Contracts\BreadcrumbServiceContract;
 
 class MenuServiceProvider extends ServiceProvider {
