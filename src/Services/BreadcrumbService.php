@@ -4,9 +4,9 @@ namespace Seblhaire\MenuAndTabUtils\Services;
 
 use Seblhaire\MenuAndTabUtils\Classes\BreadcrumbBuilder;
 
-use Seblhaire\MenuAndTabUtils\Contracts\MenuServiceContract;
+use Seblhaire\MenuAndTabUtils\Contracts\BreadcrumbServiceContract;
 
-class BreadcrumbService implements MenuServiceContract {
+class BreadcrumbService implements BreadcrumbServiceContract {
 
     public function init($id, $data) {
         return new BreadcrumbBuilder($id, $data);
