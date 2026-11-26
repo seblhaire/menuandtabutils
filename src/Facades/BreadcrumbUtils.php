@@ -3,7 +3,7 @@
 namespace Seblhaire\MenuAndTabUtils\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use Sebllhaire\MenuAndTabUtils\Services\BreadcrumbService;
+use Seblhaire\MenuAndTabUtils\Services\BreadcrumbService;
 
 class BreadcrumbUtils extends Facade {
 
